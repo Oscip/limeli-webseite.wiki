@@ -6,25 +6,15 @@
 ## Video-Planung
 Ein Getränk finden und ein Video daraus machen mit wie erfrischend es ist oder was auch immer
 ### Storyboard
-![Video Storyboard](file:///C:/Users/oscar/OneDrive%20-%20KBW%20Kantonsschule%20B%C3%BCelrain%20Winterthur/Schule/BBW/Praxis/GitCloning/bbw-praxis/Fotos/Video_Storyboard1.png)
-
- 
-Braucht ca. 8 Lektionen mit Editing
-
- 
- 
-
-
-
+![Video Storyboard](https://github.com/Oscip/Test/blob/main/Fotos/Video_Storyboard1.png)
+![Video Storyboard](https://github.com/Oscip/Test/blob/main/Fotos/Video_Storyboard2.png)
+![Video Storyboard](https://github.com/Oscip/Test/blob/main/Fotos/Video_Storyboard3.png)
 
 
 ## Bildergallery-Planung
-
+![Photo Gallery](https://github.com/Oscip/Test/blob/main/Fotos/Photo_Gallery1.png)
+![Photo Gallery](https://github.com/Oscip/Test/blob/main/Fotos/Photo_Gallery2.png)
  
-
- 
-
-
 
 ## Zeit-Planung
 
