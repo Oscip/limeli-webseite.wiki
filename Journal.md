@@ -1,2 +1,2 @@
 # 10.09.2024 
-Ich habe angefange mit der Git Repository wirklich anzufangen und habe mein Wissen mit React wieder aufgefrischt. Dabei hatte ich auch Probleme mit IntelliJ, die ich aber jetzt gelöst habe.
+Ich habe mit Github wirklich angefangen zu arbeiten und habe mein Wissen mit React wieder aufgefrischt. Dabei hatte ich auch Probleme mit IntelliJ, die ich aber jetzt gelöst habe. Ich habe noch, die Aufgaben gelöst.
