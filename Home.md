@@ -19,6 +19,8 @@ Ein Getränk finden und ein Video daraus machen mit wie erfrischend es ist oder 
 ## Zeit-Planung
 
 Datum | 27.08.2024 | 03.09.2024 | 10.09.2024 | 17.09.2024 | 24.09.2024 | 01.10.2024 | 08.10.2024 | 15.10.2024 |  
+
+
 -- | -- | -- | -- | -- | --
 Wireframe | x |   |   |   |   |   |   |   
 Video |   | x | x | x | x | x |   |   |  
