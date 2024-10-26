@@ -1,5 +1,7 @@
 # Planung
 
+
+
 ## Site-Planung
 [Drink_Company_Wireframe.pdf](https://github.com/user-attachments/files/16846559/Drink_Company_Wireframe.pdf)
 
