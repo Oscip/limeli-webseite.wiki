@@ -10,11 +10,14 @@ Heute stand das Backend im Fokus. Wir haben gelernt, wie man ein grundlegendes B
 # 1.10.2024
 ## Keine Lektion (ÜK)
 
+
 # 8.10.2024
 ## Keine Lektion (Ferien)
 
+
 # 15.10.2024
 ## Keine Lektion (Ferien)
+
 
 # 22.10.2024
 Ich habe die Planung erneut überarbeitet und optimiert. Parallel dazu ging die Arbeit am Backend weiter. Um sicherzugehen, dass ich nichts vergesse, habe ich mein Wissen dazu noch einmal aufgefrischt und weitere Aufgaben erledigt. Das Projekt enthält jetzt grundlegende Funktionalitäten für die Verwaltung von Aufgaben, inklusive Methoden zum Hinzufügen, Bearbeiten, Löschen und Abrufen von Aufgaben.
