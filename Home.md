@@ -1,6 +1,6 @@
 # Planung
 
-Das Ziel dieses Projekts ist es, eine Webseite ueber eine fiktive Firma zu erstellen, bei der alle Bilder und Videos selbst gemacht werden. Dadurch soll der gesamte Ablauf der Webseitenentwicklung erlernt werden, von der Konzeptphase bis zur finalen Umsetzung. Mein Projekt bezieht sich auf eine Getränkefirma, bei der alle Planungsdetails (wie die Galerie der Bilder, das Video, das Wireframe der Seite) hier unten beschrieben sind. Ebenso findet sich der Zeitplan, der zeigt, wann ich an welchen Aspekten jede Woche arbeiten werde.
+Das Ziel dieses Projekts ist es, eine Webseite über eine fiktive Firma zu erstellen, bei der alle Bilder und Videos selbst gemacht werden. Dadurch soll der gesamte Ablauf der Webseitenentwicklung erlernt werden, von der Konzeptphase bis zur finalen Umsetzung. Mein Projekt bezieht sich auf eine Getränkefirma, bei der alle Planungsdetails (so wie die Planung der Bilder, das Storyboard für das Video und das Wireframe der Seite) in diesem Wiki zu finden sind. Ebenso findet sich der Zeitplan, der zeigt, wann ich an welchen Aspekten jede Woche arbeiten werde.
 
 
 ## Site-Planung
@@ -8,7 +8,6 @@ Das Ziel dieses Projekts ist es, eine Webseite ueber eine fiktive Firma zu erste
 [Drink_Company_Wireframe.pdf](https://github.com/user-attachments/files/16846559/Drink_Company_Wireframe.pdf)
 
 ## Video-Planung
-Ein Getränk finden und ein Video daraus machen mit wie erfrischend es ist oder was auch immer
 ### Storyboard
 ![Video Storyboard](https://github.com/Oscip/Test/blob/main/Fotos/Video_Storyboard1.png)
 ![Video Storyboard](https://github.com/Oscip/Test/blob/main/Fotos/Video_Storyboard2.png)
