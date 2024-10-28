@@ -1,8 +1,10 @@
 # Planung
 
+Das Ziel dieses Projekts ist es, eine Webseite ueber eine fiktive Firma zu erstellen, bei der alle Bilder und Videos selbst gemacht werden. Dadurch soll der gesamte Ablauf der Webseitenentwicklung erlernt werden, von der Konzeptphase bis zur finalen Umsetzung. Mein Projekt bezieht sich auf eine Getränkefirma, bei der alle Planungsdetails (wie die Galerie der Bilder, das Video, das Wireframe der Seite) hier unten beschrieben sind. Ebenso findet sich der Zeitplan, der zeigt, wann ich an welchen Aspekten jede Woche arbeiten werde.
 
 
 ## Site-Planung
+### Wireframe
 [Drink_Company_Wireframe.pdf](https://github.com/user-attachments/files/16846559/Drink_Company_Wireframe.pdf)
 
 ## Video-Planung
