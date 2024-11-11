@@ -21,3 +21,10 @@ Heute stand das Backend im Fokus. Wir haben gelernt, wie man ein grundlegendes B
 
 # 22.10.2024
 Ich habe die Planung erneut überarbeitet und optimiert. Parallel dazu ging die Arbeit am Backend weiter. Um sicherzugehen, dass ich nichts vergesse, habe ich mein Wissen dazu noch einmal aufgefrischt und weitere Aufgaben erledigt. Das Projekt enthält jetzt grundlegende Funktionalitäten für die Verwaltung von Aufgaben, inklusive Methoden zum Hinzufügen, Bearbeiten, Löschen und Abrufen von Aufgaben.
+
+# 28.10.2024
+
+
+# 04.11.2024
+
+Während dieser Zeit war ich hauptsächlich Weg und wurde über meine Note informiert und nach Feedback gefragt und es danach ausgebessert. Dazu noch habe ich anderen geholfen beim programmieren ihrer Webseite.
