@@ -30,3 +30,9 @@ Wir haben Feedback bekommen zu Planung und konnten es noch verbessern dazu haben
 Während dieser Zeit war ich hauptsächlich Weg und wurde über meine Note informiert und nach Feedback gefragt und es danach ausgebessert. Dazu noch habe ich anderen geholfen beim programmieren ihrer Webseite.
 
 # 12.11.2024
+
+Ich habe beschlossen, mein Projekt von Grund auf neu zu starten, um es sauberer und effizienter aufzubauen. Heute habe ich die Navbar erstellt, die jetzt mit verschiedenen Links und Routern funktioniert. Danach habe ich direkt mit dem Footer begonnen, um die Grundstruktur der Seite zu vervollständigen.
+
+# 19.11.2024
+
+Am Footer habe ich weitergearbeitet und ihn weiter verfeinert. Außerdem habe ich mein GitHub-Repository aktualisiert, indem ich ein paar Änderungen vorgenommen und die Dokumentation überarbeitet habe. Es fühlt sich gut an, die Fortschritte sichtbar zu machen!
