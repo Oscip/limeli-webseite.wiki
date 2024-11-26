@@ -36,3 +36,7 @@ Ich habe beschlossen, mein Projekt von Grund auf neu zu starten, um es sauberer 
 # 19.11.2024
 
 Am Footer habe ich weitergearbeitet und ihn weiter verfeinert. Außerdem habe ich mein GitHub-Repository aktualisiert, indem ich ein paar Änderungen vorgenommen und die Dokumentation überarbeitet habe. Es fühlt sich gut an, die Fortschritte sichtbar zu machen!
+
+# 26.11.2024
+
+Ich habe an den Spinner gearbeitet, so wie an den Navbar und den Footer und habe ein wenig dazu hinzugefügt.
