@@ -40,3 +40,9 @@ Am Footer habe ich weitergearbeitet und ihn weiter verfeinert. Außerdem habe ic
 # 26.11.2024
 
 Ich habe an den Spinner gearbeitet, so wie an den Navbar und den Footer und habe ein wenig dazu hinzugefügt.
+
+# 03.12.2024
+
+Ich habe mich hautptsächlich beschäftigt mein Projekt mit Github zu verknüpfen, wofür ich sehr lange gebraucht habe. Leider habe ich bis am Ende immernoch nicht herausgefunden warum es nicht verknüpft mit Github, nachdem ich alles mögliche ausprobiert habe. Also habe ich einfach entschieden die Files einfach Manuel dann von der Seite zu uploaden damit es dann keinen Fehler gibt.
+
+# 10.12.2024
