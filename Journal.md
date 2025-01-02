@@ -46,3 +46,8 @@ Ich habe an den Spinner gearbeitet, so wie an den Navbar und den Footer und habe
 Ich habe mich hautptsächlich beschäftigt mein Projekt mit Github zu verknüpfen, wofür ich sehr lange gebraucht habe. Leider habe ich bis am Ende immernoch nicht herausgefunden warum es nicht verknüpft mit Github, nachdem ich alles mögliche ausprobiert habe. Also habe ich einfach entschieden die Files einfach Manuel dann von der Seite zu uploaden damit es dann keinen Fehler gibt.
 
 # 10.12.2024
+Ich habe einen neuen Projekt erstellt und komplett con neuangefangen und dann ein wenige Komponente oder Codestücke mitgenommen , um vielleicht herauszufinden was das Problem ist. Es gab kein Problem und ich habe an dem Projekt weitergearbeitet. 
+
+
+#17.12.2024
+Ich habe das Verknüpfen über die Kommandline geschafft und konnte den selben Repository dafür behalten. Dafür habe ich einfach einen neuen Branch erstellt und dort meine Commits gemacht und danach den alten oder Standard Branch mit dem neuen gemerged und. Dann war alles auf dem Standard Branch also der main und ich habe seitdem alles wieder auf dem Standard Branch commited
