@@ -49,5 +49,9 @@ Ich habe mich hautptsächlich beschäftigt mein Projekt mit Github zu verknüpfe
 Ich habe einen neuen Projekt erstellt und komplett con neuangefangen und dann ein wenige Komponente oder Codestücke mitgenommen , um vielleicht herauszufinden was das Problem ist. Es gab kein Problem und ich habe an dem Projekt weitergearbeitet. 
 
 
-#17.12.2024
-Ich habe das Verknüpfen über die Kommandline geschafft und konnte den selben Repository dafür behalten. Dafür habe ich einfach einen neuen Branch erstellt und dort meine Commits gemacht und danach den alten oder Standard Branch mit dem neuen gemerged und. Dann war alles auf dem Standard Branch also der main und ich habe seitdem alles wieder auf dem Standard Branch commited
+# 17.12.2024
+Ich habe das Verknüpfen über die Kommandline geschafft und konnte den selben Repository dafür behalten. Dafür habe ich einfach einen neuen Branch erstellt und dort meine Commits gemacht und danach den alten oder Standard Branch mit dem neuen gemerged und. Dann war alles auf dem Standard Branch also der main und ich habe seitdem alles wieder auf dem Standard Branch commited.
+
+# 14.01.2024
+
+Ich habe heute an den Carousel gearbeitet, wie an der Image Gallery, die auch sehr gut funktionieren. Dazu noch habe ich den Footer erstellt. Ich habe auch noch ein paar Mal heute commited und habe allfählige Fehler behoben. 
