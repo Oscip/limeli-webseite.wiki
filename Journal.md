@@ -98,6 +98,7 @@ Ich habe die GitHub-Verknüpfung über die Kommandozeile gelöst. Ein neuer Bran
 ---
 
 ## 07.01.2025
+### Abwesend
 ---
 
 ## 14.01.2025
