@@ -35,7 +35,7 @@ Heute stand das Backend im Fokus. Ich habe gelernt, wie man ein grundlegendes Ba
 
 ## 22.10.2024
 **Planung und Backend-Optimierungen**  
-Ich habe die Planung weiter überarbeitet und optimiert. Außerdem habe ich grundlegende Funktionen für die Verwaltung von Aufgaben im Backend implementiert, darunter Methoden zum Hinzufügen, Bearbeiten, Löschen und Abrufen von Aufgaben.
+Ich habe die Planung weiter überarbeitet und optimiert. Ausserdem habe ich grundlegende Funktionen für die Verwaltung von Aufgaben im Backend implementiert, darunter Methoden zum Hinzufügen, Bearbeiten, Löschen und Abrufen von Aufgaben.
 
 ---
 
@@ -102,7 +102,7 @@ Ich habe die GitHub-Verknüpfung über die Kommandozeile gelöst. Ein neuer Bran
 
 ## 14.01.2025
 **Carousel und Image Gallery**  
-Ich habe am **Carousel** und an der **Image Gallery** gearbeitet, die jetzt gut funktionieren. Außerdem wurde der **Footer** fertiggestellt, und ich habe einige Bugs behoben sowie regelmäßig committed.
+Ich habe am **Carousel** und an der **Image Gallery** gearbeitet, die jetzt gut funktionieren. Ausserdem wurde der **Footer** fertiggestellt, und ich habe einige Bugs behoben sowie regelmäsig committed.
 
 ---
 
@@ -116,7 +116,7 @@ Ich habe am **Carousel** und an der **Image Gallery** gearbeitet, die jetzt gut 
   - Drei verschiedene Labels erstellt durch Austausch von Bildern.
 
 - **Kamera und Beleuchtung:**  
-  - Verschiedene Einstellungen ausprobiert, einschließlich HDRI-Beleuchtung für ein besseres Ergebnis.  
+  - Verschiedene Einstellungen ausprobiert, einschliesslich HDRI-Beleuchtung für ein besseres Ergebnis.  
 
 - **Hintergrund mit Zutaten:**  
   - Erstellung von Objekten (Meshes) für Apfel, Minze und Honig.  
@@ -133,6 +133,6 @@ Ich habe am **Carousel** und an der **Image Gallery** gearbeitet, die jetzt gut 
 
 **Integration:**  
 - Das gerenderte Video wurde in die Webseite eingebettet.  
-- Tests durchgeführt mit **Lighthouse** und **Web Vitals**, wobei nur größere Probleme behoben wurden.
+- Tests durchgeführt mit **Lighthouse** und **Web Vitals**, wobei nur grössere Probleme behoben wurden.
 
 ---
